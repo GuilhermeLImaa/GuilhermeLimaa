@@ -8,7 +8,7 @@
   <a href="mailto:gs18398@gmail.com">
     <img src="https://img.shields.io/badge/E--mail-Contato-red?style=for-the-badge&logo=gmail">
   </a>
-  <a href="https://www.linkedin.com/in/SEU-LINKEDIN-AQUI">
+  <a href="https://www.linkedin.com/in/https://www.linkedin.com/in/guilherme-germano-69b990289/">
     <img src="https://img.shields.io/badge/LinkedIn-Perfil-blue?style=for-the-badge&logo=linkedin">
   </a>
   <a href="https://github.com/GuilhermeLimaa">
@@ -89,7 +89,6 @@ Tenho interesse em atuar com:
 ## 📌 Próximos projetos
 
 - 🐾 TrilhaPet — aplicativo mobile para cuidados e alertas de pets;
-- 🛒 Pit Lov Store — loja virtual em WordPress/WooCommerce;
 - 💻 Projetos Front-end responsivos;
 - 📱 Estudos práticos com Kotlin e Firebase.
 
